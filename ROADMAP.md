@@ -28,3 +28,5 @@ V1.9.1: player-mass logarithmic difficulty scaling; 22% rival enemies, increased
 V1.10 Voidborn: procedural layered shadow creature renderer, six renamed evolution stages, Veyrith/Nythral/Kharvoss/Ashvyr/Orravex, crystal pickups and violet UI. Concept art is target, not exact sprite implementation. Next polish: distinct silhouettes, terrain textures, effects, performance testing.
 
 V1.11: shared procedural frame cache, smoothed facing, adaptive enemy animation rates, animated preview, optional 4x4 PNG atlas loader (assets/wisp.png, shade.png, wraith.png, revenant.png, dreadborn.png, sovereign.png). Actual illustrated atlases not uploaded; procedural fallback active. Mobile testing pending.
+
+V1.12: Obsidian/Ethereal HUD committed; full-screen arena, angular essence counter, translucent controls, compact minimap, Surge label, refined menu. V1.11 archived. Enemy species and illustrated atlases pending; device testing pending.
