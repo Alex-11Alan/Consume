@@ -1,5 +1,5 @@
 # CONSUME
-Current build: V1.9 Survival, index.html. V1.3–V1.8 archived. Deployment and mobile testing pending.
+Current build: V1.9.1 Adaptive Survival, index.html. V1.3–V1.9 archived. Deployment and mobile testing pending.
 
 ## Roadmap
 - V1.4 Core gameplay: smarter enemies, sprint, smooth camera and consumption.
@@ -22,3 +22,5 @@ V1.7: five blended terrain regions, regional decorative formations, nutrient col
 V1.8 design direction: prioritize consume-grow-survive, avoid feature bloat. Existing evolution and biome mechanics retained. Reassess future modes before expanding scope.
 
 V1.9: spawn mass capped by player mass and region, spawn exclusion radius increased, 55% prey mass transfer, matched speed scaling, sprint drain 30/s and recovery 18/s with 30% exhaustion recovery threshold, death summary and danger labels. No extra modes.
+
+V1.9.1: player-mass logarithmic difficulty scaling; 22% rival enemies, increased enemy nutrient/prey conversion, movement and vision, pursuit prediction, population target 55–73, spawn mass <=99. Early enemy speed and growth reduced. No automatic enemy mass grants. Balance requires playtesting.
