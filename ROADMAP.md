@@ -1,9 +1,9 @@
 # CONSUME
-Current build: V1.4, index.html. Original V1.3: versions/consume-v1.3.html. V1.4 requires iPhone playtesting.
+Current build: V1.5 Living Abyss, index.html. V1.4 archived at versions/consume-v1.4.html. V1.5 committed; deployment and iPhone playtesting pending. Original V1.3: versions/consume-v1.3.html. V1.4 requires iPhone playtesting.
 
 ## Roadmap
 - V1.4 Core gameplay: smarter enemies, sprint, smooth camera and consumption.
-- V1.5 Graphics redesign: organic creatures, animations, lighting, particles, UI.
+- V1.5 Graphics redesign (implemented): organic creatures, animations, lighting, particles, UI.
 - V1.6 Growth and evolution: visible stages, three specializations.
 - V1.7 Biomes and ecosystems: five distinct regions, seamless transitions.
 - V1.8 Creature customization: colors, shapes, eyes, appendages, skins, presets.
