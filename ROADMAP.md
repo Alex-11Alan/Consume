@@ -1,12 +1,12 @@
 # CONSUME
-Current build: V1.7 Living Ecosystems, index.html. V1.3–V1.6 archived in versions/. Deployment and mobile testing pending.
+Current build: V1.8 Refined, index.html. V1.3–V1.7 archived. Deployment and mobile testing pending.
 
 ## Roadmap
 - V1.4 Core gameplay: smarter enemies, sprint, smooth camera and consumption.
 - V1.5 Graphics redesign (implemented): organic creatures, animations, lighting, particles, UI.
 - V1.6 Growth and evolution (implemented): visible stages, three specializations.
 - V1.7 Biomes and ecosystems (implemented): five distinct regions, seamless transitions.
-- V1.8 Creature customization: colors, shapes, eyes, appendages, skins, presets.
+- V1.8 Design and refinement (implemented): preset skins, minimal HUD, translucent controls, restrained visual palette. Advanced customization dropped to preserve simplicity.
 - V1.9 Game modes: survival, endless, timed, hardcore, sandbox and challenges.
 - V2.0 Persistent progression: achievements, cosmetics, records and local saves.
 - V2.1 Audio, accessibility and optimization.
@@ -18,3 +18,5 @@ Read index.html before editing. Preserve existing functionality and commit each 
 V1.6: circular core overlap >50% of smaller body, 1.2x mass eligibility unchanged. Start menu and saved cosmetic preferences. Stages at 10/40/100/250/600/1500 mass. Path bonuses at 40 mass: Predator +20% prey gain, Guardian +20% nutrient gain, Phantom +12% speed. Advanced customization remains planned for V1.8.
 
 V1.7: five blended terrain regions, regional decorative formations, nutrient colors, values and spawn density, regional enemy personality pools and spawn mass caps, terrain minimap and current biome indicator. No environmental damage or movement restrictions added.
+
+V1.8 design direction: prioritize consume-grow-survive, avoid feature bloat. Existing evolution and biome mechanics retained. Reassess future modes before expanding scope.
