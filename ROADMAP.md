@@ -1,5 +1,5 @@
 # CONSUME
-Current build: V1.10 Voidborn, index.html. V1.9.1 archived. Deployment and mobile testing pending.
+Current build: V1.11 animation foundation, index.html. V1.10 archived. Illustrated atlases pending.
 
 ## Roadmap
 - V1.4 Core gameplay: smarter enemies, sprint, smooth camera and consumption.
@@ -26,3 +26,5 @@ V1.9: spawn mass capped by player mass and region, spawn exclusion radius increa
 V1.9.1: player-mass logarithmic difficulty scaling; 22% rival enemies, increased enemy nutrient/prey conversion, movement and vision, pursuit prediction, population target 55–73, spawn mass <=99. Early enemy speed and growth reduced. No automatic enemy mass grants. Balance requires playtesting.
 
 V1.10 Voidborn: procedural layered shadow creature renderer, six renamed evolution stages, Veyrith/Nythral/Kharvoss/Ashvyr/Orravex, crystal pickups and violet UI. Concept art is target, not exact sprite implementation. Next polish: distinct silhouettes, terrain textures, effects, performance testing.
+
+V1.11: shared procedural frame cache, smoothed facing, adaptive enemy animation rates, animated preview, optional 4x4 PNG atlas loader (assets/wisp.png, shade.png, wraith.png, revenant.png, dreadborn.png, sovereign.png). Actual illustrated atlases not uploaded; procedural fallback active. Mobile testing pending.
