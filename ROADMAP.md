@@ -1,10 +1,10 @@
 # CONSUME
-Current build: V1.5 Living Abyss, index.html. V1.4 archived at versions/consume-v1.4.html. V1.5 committed; deployment and iPhone playtesting pending. Original V1.3: versions/consume-v1.3.html. V1.4 requires iPhone playtesting.
+Current build: V1.6 Evolution, index.html. V1.3–V1.5 archived in versions/. V1.6 committed; deployment and mobile testing pending.
 
 ## Roadmap
 - V1.4 Core gameplay: smarter enemies, sprint, smooth camera and consumption.
 - V1.5 Graphics redesign (implemented): organic creatures, animations, lighting, particles, UI.
-- V1.6 Growth and evolution: visible stages, three specializations.
+- V1.6 Growth and evolution (implemented): visible stages, three specializations.
 - V1.7 Biomes and ecosystems: five distinct regions, seamless transitions.
 - V1.8 Creature customization: colors, shapes, eyes, appendages, skins, presets.
 - V1.9 Game modes: survival, endless, timed, hardcore, sandbox and challenges.
@@ -14,3 +14,5 @@ Current build: V1.5 Living Abyss, index.html. V1.4 archived at versions/consume-
 
 ## Development workflow
 Read index.html before editing. Preserve existing functionality and commit each tested update. Keep this roadmap current. Mobile Safari is the primary target; prevent joystick gestures from scrolling the page. Preserve simple consume-grow gameplay. Map 2600 x 2600, 55 enemies, spawn mass below 100, consumption threshold 1.2x unless deliberately rebalanced. Git history is the source of truth. Public hosting via GitHub Pages from main root; enable in repository settings.
+
+V1.6: circular core overlap >50% of smaller body, 1.2x mass eligibility unchanged. Start menu and saved cosmetic preferences. Stages at 10/40/100/250/600/1500 mass. Path bonuses at 40 mass: Predator +20% prey gain, Guardian +20% nutrient gain, Phantom +12% speed. Advanced customization remains planned for V1.8.
